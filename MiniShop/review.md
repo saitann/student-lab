@@ -16,6 +16,9 @@ Browser: 1 notebook and 5 pencils showed $19.50, as expected.
 Stock limit: a 3rd notebook was refused with "Quantity exceeds stock".
 The cart stayed at 2 notebooks, $24.00.
 Reload: the cart was still there after refreshing, total $24.00.
+Search "pen" showed Pen, Pencil and Pen tray.
+The Paper category showed only Notebook and Sketch pad.
+Sorting by price low to high ordered the visible items correctly.
 
 ## Review decision
 I changed the stock rule that Copilot wrote in spec.md into my own words,
