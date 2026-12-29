@@ -19,6 +19,7 @@ Reload: the cart was still there after refreshing, total $24.00.
 Search "pen" showed Pen, Pencil and Pen tray.
 The Paper category showed only Notebook and Sketch pad.
 Sorting by price low to high ordered the visible items correctly.
+All cart and catalog checks in the lab handout passed.
 
 ## Review decision
 I changed the stock rule that Copilot wrote in spec.md into my own words,
