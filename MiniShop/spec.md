@@ -20,3 +20,4 @@ The browser restores only saved product IDs and quantities.
 It sends these values to the server again before showing the cart.
 
 # Out of scope today (online payment)
+Online payment is not part of today's work.
