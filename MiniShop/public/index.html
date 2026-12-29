@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniShop | Studio supplies</title><link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script></head>
+<body><header><strong>MiniShop</strong> <span>Studio supplies</span></header>
+<main><section><h1>On your desk</h1>
+<div class="controls">
+<label>Search<input type="search" id="query" placeholder="Try pen"></label>
+<label>Category<select id="category"><option value="">All categories</option><option>Paper</option><option>Writing</option><option>Desk</option></select></label>
+<label>Sort<select id="sort"><option value="">Featured</option><option value="asc">Price low to high</option><option value="desc">Price high to low</option></select></label>
+</div><div id="products"></div></section>
+<aside><h2>Your cart</h2><div id="cart"></div>
+<p class="total">Total <strong id="total">$0.00</strong></p>
+<p role="status" id="notice"></p></aside></main>
+</body></html>
