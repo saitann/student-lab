@@ -1,0 +1,4 @@
+- Money is stored and calculated in integer cents.
+- Use catalog prices. Ignore prices sent by the browser.
+- Test command: run "node --test shop.test.js" inside MiniShop.
+- Do not change the existing test expectations.

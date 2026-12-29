@@ -1,0 +1,56 @@
+- [ ] Setup
+- [ ] Use Node.js 22 or newer.
+- [ ] Check that npm, a database, payment details, and API keys are not needed.
+- [ ] Run `node server.js` in the MiniShop folder.
+- [ ] Open http://127.0.0.1:3000, or use port 3001 if 3000 is taken.
+- [ ] Run `node --test shop.test.js`.
+- [ ] Confirm only the empty-cart test passes at first.
+
+- [ ] Specify and plan
+- [ ] Write `spec.md` with the stock rule in simple words.
+- [ ] Add one normal cart action to `spec.md`.
+- [ ] Add one invalid cart action to `spec.md`.
+- [ ] Describe what happens after a reload in `spec.md`.
+- [ ] Add one feature that is out of scope today.
+- [ ] Add `.github/copilot-instructions.md`.
+- [ ] Put the money rule in the instructions file.
+- [ ] Put the test command in the instructions file.
+- [ ] Trace the product list from `server.js` to `public/app.js`.
+- [ ] Find the cart validation and screen update locations.
+- [ ] Cite relevant files for both traces.
+- [ ] Ask for a review of the plan.
+- [ ] Plan small catalog, quote, and cart changes.
+- [ ] Wait for review before editing code.
+- [ ] Save reviewed steps in `plan.md`.
+
+- [ ] Build
+- [ ] Read `public/index.html` for control IDs.
+- [ ] Start with changes in `public/app.js` and `quote.js`.
+- [ ] Return all required fields from `GET /api/products`.
+- [ ] Make `POST /api/quote` accept an array of IDs and quantities.
+- [ ] Make `POST /api/quote` return `totalCents`.
+- [ ] Reject bad input with `RangeError` in `quote.js`.
+- [ ] Return HTTP 400 with an error message for bad server input.
+- [ ] Allow one row only for each product ID.
+- [ ] Reject duplicate product IDs.
+- [ ] Reject unknown product IDs.
+- [ ] Reject quantities below 1 or above stock.
+- [ ] Ignore submitted prices and use catalog prices.
+- [ ] Store only product IDs and quantities in browser storage.
+- [ ] Recheck saved cart items when the page reloads.
+- [ ] Never send personal data.
+
+- [ ] Test
+- [ ] Keep the existing tests in `shop.test.js`.
+- [ ] Add test cases for cart validation.
+- [ ] Add a test for the corrected quantity behavior.
+- [ ] Run `node --test shop.test.js`.
+- [ ] Do one check in the browser.
+
+- [ ] Hand in
+- [ ] Complete `review.md`.
+- [ ] Record actual test results in `review.md`.
+- [ ] Record one browser check in `review.md`.
+- [ ] Record one AI suggestion that was changed.
+- [ ] Save the final project for Day 2.
+- [ ] Note any AI actions that could not be tried.
